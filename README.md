@@ -62,6 +62,9 @@ Here are some ideas to get you started: -->
 ### Scheduleparlor Web Application
 Laravel based Web Application of Booking a photographer
 
+### Online Shoppingcart Web Application
+Laravel based Web Application for shopping
+
 ### Casino Web Application
 Laravel based Web Application of Casino
 
